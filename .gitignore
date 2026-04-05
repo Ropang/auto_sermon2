@@ -1,0 +1,5 @@
+credentials/client_secret.json
+credentials/token.json
+tmp/
+*.pyc
+__pycache__/
